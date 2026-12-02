@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime outputs (không commit dữ liệu thu thập)
+download/
+*.xlsx
+!docs/**
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Node (dùng tạm để generate tài liệu — không commit)
+.docs-build/
+node_modules/
+
+# Temp
+*.tmp
+*.log
