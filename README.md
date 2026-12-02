@@ -58,8 +58,8 @@ Kiểm tra đang đúng chỗ: gõ `dir` (Windows) hoặc `ls` (macOS/Linux) —
 Chỉ làm lần đầu. Có thể chạy ở thư mục cha:
 
 ```bash
-git clone <URL_REPO_CUA_BAN>
-cd crawl-tu-lieu-van-kien-dang
+git clone https://github.com/vanquang8504/tu-lieu-van-kien-dang.git
+cd tu-lieu-van-kien-dang
 ```
 
 Nếu đã có sẵn code trên máy, bỏ qua bước này và chỉ `cd` vào thư mục dự án.
